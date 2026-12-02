@@ -15,7 +15,7 @@ feh --bg-scale /home/tgr/background.jpg &
 dwmblocks &
 
 # Keyboard layout (no sudo needed)
-setxkbmap us,bg -variant dvorak,phonetic -option grp:shifts_toggle
+#setxkbmap us,bg -variant dvorak,phonetic -option grp:shifts_toggle
 
 # Auto-start Discord Flatpak
 #flatpak run --env=ZYPAK_DISABLE_SANDBOX=1 com.discordapp.Discord &
